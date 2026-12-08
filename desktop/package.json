@@ -1,0 +1,15 @@
+{
+  "name": "nullpass-desktop",
+  "productName": "NullPass",
+  "version": "0.1.1",
+  "description": "NullPass — interface nativa do gerenciador de senhas local.",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "start:debug": "ELECTRON_ENABLE_LOGGING=1 electron ."
+  },
+  "devDependencies": {
+    "electron": "^31.7.7"
+  }
+}
